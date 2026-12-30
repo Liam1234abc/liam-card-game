@@ -1,0 +1,6 @@
+# Your art is part of your finished work — it gets committed.
+# Only secrets, dependencies, and OS junk stay out.
+.env
+.env.local
+node_modules/
+.DS_Store

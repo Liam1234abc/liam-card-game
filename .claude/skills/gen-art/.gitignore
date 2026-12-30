@@ -1,0 +1,5 @@
+# Safety net: if a key file ever lands in this folder, never commit it.
+# (The real key lives in the kit root .env — one file for the whole kit.)
+.env
+.env.local
+.env.*.local
